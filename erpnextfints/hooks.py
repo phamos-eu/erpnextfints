@@ -7,11 +7,11 @@ from . import __version__ as app_version  # noqa: F401
 
 app_name = "erpnextfints"
 app_title = "ERPNextFinTS"
-app_publisher = "jHetzer"
+app_publisher = "phamos.eu"
 app_description = "FinTS Connector for ERPNext (Germany)"
 app_icon = "fa fa-university"
 app_color = "#3498db"
-app_email = "jHetzer@users.noreply.github.com"
+app_email = "support@phamos.eu"
 app_license = "MIT"
 
 # Includes in <head>
